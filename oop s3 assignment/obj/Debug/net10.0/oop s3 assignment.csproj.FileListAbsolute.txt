@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\bin\Debug\net10.0\oop s3 assignment.exe
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\bin\Debug\net10.0\oop s3 assignment.deps.json
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\bin\Debug\net10.0\oop s3 assignment.runtimeconfig.json
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\bin\Debug\net10.0\oop s3 assignment.runtimeconfig.dev.json
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\bin\Debug\net10.0\oop s3 assignment.dll
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\bin\Debug\net10.0\oop s3 assignment.pdb
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\oop s3 assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\oop s3 assignment.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\oop s3 assignment.AssemblyInfo.cs
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\oop s3 assignment.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\oop s3 assignment.dll
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\refint\oop s3 assignment.dll
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\oop s3 assignment.pdb
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\oop s3 assignment.genruntimeconfig.cache
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\ref\oop s3 assignment.dll
+C:\Users\user\Desktop\Backend\coding\oop session 3\oop s3 assignment\obj\Debug\net10.0\oop s3 a.5F26D214.Up2Date

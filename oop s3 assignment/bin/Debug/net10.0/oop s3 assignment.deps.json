@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "oop s3 assignment/1.0.0": {
+        "runtime": {
+          "oop s3 assignment.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "oop s3 assignment/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
